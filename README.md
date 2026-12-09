@@ -2,7 +2,7 @@
 
 Hello 🖥 🌎!
 
-My name is _Thursheyco (thur-shake-o) Arreguin (aa-r-eh-g-IH-n)_, I go by **(shake-o)** for short, and I have been using this website to keep track of my **Technology Skills** for mobile apps that I have currently gained. Also, SkateBudy can be found [here](https://play.google.com/store/apps/details?id=com.thursheyco.skatebud) Android, and follow me on Instagram **@SkateBudy**. For any suggestions or questions on it email me please at sheycoa@gmail.com
+My name is _Thursheyco (thur-shake-o) Arreguin (aa-r-eh-g-IH-n)_, I go by **(shake-o)** for short, and I have been using this website to keep track of my **Technology Skills** for mobile apps that I have currently gained. Also, follow me on Instagram **@SkateBudy**. For any suggestions or questions on running **SkateBudy** email me please at sheycoa@gmail.com or direct message me on Instagram.
 
 ## Challenges Completed
 - PickMatch Game in Swift for iOS
